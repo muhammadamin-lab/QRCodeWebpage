@@ -1,0 +1,69 @@
+* {
+    margin: 0px;
+}
+
+body {
+    background-color: #D6E1F0;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: auto;
+    font-style: normal;
+    height: 100%;
+   
+}
+.main{
+     width: 22%;
+    height: 60%;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 550px;
+    margin-top: 80px;
+    padding: 10px;
+}
+.image img{
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+}
+.textarea{
+    width: 80%;
+    margin-top: 20px;
+
+}
+.textarea h1{
+    font-size: 20px;
+    
+}
+.textarea p{
+    font-size: 15px;
+    margin-top: 15px;
+    color: rgba(0, 0, 0, 0.486);
+}
+
+@media (min-width: 300px) and (max-width: 980px) {
+    body{
+        background-color: #D6E1F0;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: auto;
+    font-style: normal;
+    height: 100%;
+    }
+    .main{
+         width: 60%;
+    height: 60%;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 64px;
+    margin-top: 70px;
+    padding: 5px;
+}
+    }
